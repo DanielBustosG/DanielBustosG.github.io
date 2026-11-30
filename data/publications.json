@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-23",
+  "generated": "2026-11-30",
   "source": "OpenAlex",
   "filters": [
     "author.orcid:0000-0002-2136-2305",
     "author.id:A5137396268"
   ],
-  "count": 56,
-  "citations": 501,
+  "count": 53,
+  "citations": 496,
   "h_index": 13,
   "i10_index": 19,
   "works": [
@@ -93,6 +93,31 @@
       "type": "article"
     },
     {
+      "id": "https://openalex.org/W7222143384",
+      "title": "Provenance-Associated Confounding in Cross-Collection Comparisons of Urease Inhibitors: A Quantified Reference Scale and a Domain-Aware Alternative",
+      "authors": [
+        "Javier Farías-Abarca",
+        "Gabriela Urra",
+        "Constanza Henríquez",
+        "Osvaldo Yáñez",
+        "Manuel I. Osorio",
+        "Jonathan Palma",
+        "Luis Morales-Quintana",
+        "Reynier Suardíaz",
+        "Daniel Bustos"
+      ],
+      "venue": "International Journal of Molecular Sciences",
+      "year": 2026,
+      "volume": "27",
+      "issue": "20",
+      "pages": "9159-9159",
+      "doi": "https://doi.org/10.3390/ijms27209159",
+      "url": "https://doi.org/10.3390/ijms27209159",
+      "oa_url": "https://doi.org/10.3390/ijms27209159",
+      "citations": 1,
+      "type": "article"
+    },
+    {
       "id": "https://openalex.org/W7162811089",
       "title": "Coordination-driven structural modulation of ligand confinement and biological response in calcium–alginate networks: A multiscale computational–experimental study",
       "authors": [
@@ -157,31 +182,6 @@
       "doi": "https://doi.org/10.1002/prot.70167",
       "url": "https://doi.org/10.1002/prot.70167",
       "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/prot.70167",
-      "citations": 0,
-      "type": "article"
-    },
-    {
-      "id": "https://openalex.org/W7222143384",
-      "title": "Provenance-Associated Confounding in Cross-Collection Comparisons of Urease Inhibitors: A Quantified Reference Scale and a Domain-Aware Alternative",
-      "authors": [
-        "Javier Farías-Abarca",
-        "Gabriela Urra",
-        "Constanza Henríquez",
-        "Osvaldo Yáñez",
-        "Manuel I. Osorio",
-        "Jonathan Palma",
-        "Luis Morales-Quintana",
-        "Reynier Suardíaz",
-        "Daniel Bustos"
-      ],
-      "venue": "International Journal of Molecular Sciences",
-      "year": 2026,
-      "volume": "27",
-      "issue": "20",
-      "pages": "9159-9159",
-      "doi": "https://doi.org/10.3390/ijms27209159",
-      "url": "https://doi.org/10.3390/ijms27209159",
-      "oa_url": "https://doi.org/10.3390/ijms27209159",
       "citations": 0,
       "type": "article"
     },
@@ -491,30 +491,7 @@
       "doi": "https://doi.org/10.1016/j.foodres.2024.115125",
       "url": "https://doi.org/10.1016/j.foodres.2024.115125",
       "oa_url": "https://research.rug.nl/en/publications/9f4b4bb6-00f1-4621-82be-0c079230a3ca",
-      "citations": 15,
-      "type": "article"
-    },
-    {
-      "id": "https://openalex.org/W4390862229",
-      "title": "An intracellular hydrophobic nexus critical for hERG1 channel slow deactivation",
-      "authors": [
-        "Whitney A. Stevens-Sostre",
-        "Lisandra Flores-Aldama",
-        "Daniel Bustos",
-        "Jin Li",
-        "João H. Morais-Cabral",
-        "Lucie Delemotte",
-        "Gail A. Robertson"
-      ],
-      "venue": "Biophysical Journal",
-      "year": 2024,
-      "volume": "123",
-      "issue": "14",
-      "pages": "2024-2037",
-      "doi": "https://doi.org/10.1016/j.bpj.2024.01.010",
-      "url": "https://doi.org/10.1016/j.bpj.2024.01.010",
-      "oa_url": "http://www.cell.com/article/S0006349524000262/pdf",
-      "citations": 13,
+      "citations": 14,
       "type": "article"
     },
     {
@@ -565,6 +542,29 @@
       "doi": "https://doi.org/10.1016/j.plaphy.2024.108668",
       "url": "https://doi.org/10.1016/j.plaphy.2024.108668",
       "oa_url": null,
+      "citations": 13,
+      "type": "article"
+    },
+    {
+      "id": "https://openalex.org/W4390862229",
+      "title": "An intracellular hydrophobic nexus critical for hERG1 channel slow deactivation",
+      "authors": [
+        "Whitney A. Stevens-Sostre",
+        "Lisandra Flores-Aldama",
+        "Daniel Bustos",
+        "Jin Li",
+        "João H. Morais-Cabral",
+        "Lucie Delemotte",
+        "Gail A. Robertson"
+      ],
+      "venue": "Biophysical Journal",
+      "year": 2024,
+      "volume": "123",
+      "issue": "14",
+      "pages": "2024-2037",
+      "doi": "https://doi.org/10.1016/j.bpj.2024.01.010",
+      "url": "https://doi.org/10.1016/j.bpj.2024.01.010",
+      "oa_url": "https://www.cell.com/article/S0006349524000262/pdf",
       "citations": 11,
       "type": "article"
     },
@@ -588,7 +588,7 @@
       "doi": "https://doi.org/10.3390/gels10030185",
       "url": "https://doi.org/10.3390/gels10030185",
       "oa_url": "https://www.mdpi.com/2310-2861/10/3/185/pdf?version=1709876789",
-      "citations": 10,
+      "citations": 11,
       "type": "article"
     },
     {
@@ -814,7 +814,7 @@
       "doi": "https://doi.org/10.1021/acsomega.2c05672",
       "url": "https://doi.org/10.1021/acsomega.2c05672",
       "oa_url": "https://pubs.acs.org/doi/pdf/10.1021/acsomega.2c05672",
-      "citations": 11,
+      "citations": 10,
       "type": "article"
     },
     {
@@ -973,28 +973,6 @@
       "type": "article"
     },
     {
-      "id": "https://openalex.org/W4211199076",
-      "title": "Multi-Equilibrium Point Coupled Tanks System: a tutorial about LPV modelling and control design",
-      "authors": [
-        "Jorge A. Zolorza",
-        "Jonathan M. Palma",
-        "Leonardo P. Carvalho",
-        "Daniel Bustos",
-        "Cecília F. Morais",
-        "Karina A. Barbosa"
-      ],
-      "venue": "IEEE CHILEAN Conference on Electrical, Electronics Engineering, Information and Communication Technologies (CHILECON)",
-      "year": 2021,
-      "volume": null,
-      "issue": null,
-      "pages": "1-7",
-      "doi": "https://doi.org/10.1109/chilecon54041.2021.9702916",
-      "url": "https://doi.org/10.1109/chilecon54041.2021.9702916",
-      "oa_url": null,
-      "citations": 2,
-      "type": "conference-paper"
-    },
-    {
       "id": "https://openalex.org/W4200270575",
       "title": "A Novel Theoretical Probabilistic Model for Opportunistic Routing with Applications in Energy Consumption for WSNs",
       "authors": [
@@ -1016,6 +994,28 @@
       "oa_url": "https://doi.org/10.3390/s21238058",
       "citations": 2,
       "type": "article"
+    },
+    {
+      "id": "https://openalex.org/W4211199076",
+      "title": "Multi-Equilibrium Point Coupled Tanks System: a tutorial about LPV modelling and control design",
+      "authors": [
+        "Jorge A. Zolorza",
+        "Jonathan M. Palma",
+        "Leonardo P. Carvalho",
+        "Daniel Bustos",
+        "Cecília F. Morais",
+        "Karina A. Barbosa"
+      ],
+      "venue": "IEEE CHILEAN Conference on Electrical, Electronics Engineering, Information and Communication Technologies (CHILECON)",
+      "year": 2021,
+      "volume": null,
+      "issue": null,
+      "pages": "1-7",
+      "doi": "https://doi.org/10.1109/chilecon54041.2021.9702916",
+      "url": "https://doi.org/10.1109/chilecon54041.2021.9702916",
+      "oa_url": null,
+      "citations": 2,
+      "type": "conference-paper"
     },
     {
       "id": "https://openalex.org/W3177758559",
@@ -1059,7 +1059,7 @@
       "doi": "https://doi.org/10.1038/s41598-020-65679-6",
       "url": "https://doi.org/10.1038/s41598-020-65679-6",
       "oa_url": "https://www.nature.com/articles/s41598-020-65679-6.pdf",
-      "citations": 32,
+      "citations": 31,
       "type": "article"
     },
     {
@@ -1104,7 +1104,7 @@
       "pages": "412a-412a",
       "doi": "https://doi.org/10.1016/j.bpj.2019.11.2330",
       "url": "https://doi.org/10.1016/j.bpj.2019.11.2330",
-      "oa_url": "http://www.cell.com/article/S0006349519332631/pdf",
+      "oa_url": "https://www.cell.com/article/S0006349519332631/pdf",
       "citations": 0,
       "type": "article"
     },
@@ -1127,7 +1127,7 @@
       "doi": "https://doi.org/10.1016/j.biocel.2019.04.010",
       "url": "https://doi.org/10.1016/j.biocel.2019.04.010",
       "oa_url": null,
-      "citations": 19,
+      "citations": 18,
       "type": "article"
     },
     {
@@ -1150,27 +1150,6 @@
       "oa_url": "https://www.mdpi.com/1422-0067/20/18/4651/pdf?version=1568883868",
       "citations": 3,
       "type": "erratum"
-    },
-    {
-      "id": "https://openalex.org/W2908544141",
-      "title": "Elucidating the role of the intracellular pH sensing mechanism of TASK-2 K2P channel",
-      "authors": [
-        "Wendy González",
-        "Daniel Bustos",
-        "Francisco Sepúlveda",
-        "Guierdy Concha",
-        "Leandro Zúñiga"
-      ],
-      "venue": "MOL2NET International Conference on Multidisciplinary Sciences (MOL2NET)",
-      "year": 2019,
-      "volume": null,
-      "issue": null,
-      "pages": "6119-6119",
-      "doi": "https://doi.org/10.3390/mol2net-04-06119",
-      "url": "https://doi.org/10.3390/mol2net-04-06119",
-      "oa_url": "https://doi.org/10.3390/mol2net-04-06119",
-      "citations": 0,
-      "type": "conference-abstract"
     },
     {
       "id": "https://openalex.org/W2914426104",
@@ -1212,7 +1191,7 @@
       "doi": "https://doi.org/10.3390/ijms19082437",
       "url": "https://doi.org/10.3390/ijms19082437",
       "oa_url": "https://www.mdpi.com/1422-0067/19/8/2437/pdf",
-      "citations": 20,
+      "citations": 18,
       "type": "article"
     },
     {
@@ -1254,31 +1233,9 @@
       "pages": "484a-484a",
       "doi": "https://doi.org/10.1016/j.bpj.2017.11.2660",
       "url": "https://doi.org/10.1016/j.bpj.2017.11.2660",
-      "oa_url": "http://www.cell.com/article/S0006349517338924/pdf",
+      "oa_url": "https://www.cell.com/article/S0006349517338924/pdf",
       "citations": 0,
       "type": "article"
-    },
-    {
-      "id": "https://openalex.org/W2906336334",
-      "title": "EVOLUTIONARY VARIATIONS IN HLH DOMAIN MODULATES THE FAST INACTIVATION PHASE IN CALCIUM SELECTIVE TRP CHANNELS.",
-      "authors": [
-        "Seabastian Brauchi",
-        "Lisandra Flores",
-        "Kattina Zavala",
-        "Juan C Opazo",
-        "Daniel Bustos",
-        "Wendy Gonzalez"
-      ],
-      "venue": "MOL2NET International Conference on Multidisciplinary Sciences (MOL2NET)",
-      "year": 2018,
-      "volume": null,
-      "issue": null,
-      "pages": "6096-6096",
-      "doi": "https://doi.org/10.3390/mol2net-04-06096",
-      "url": "https://doi.org/10.3390/mol2net-04-06096",
-      "oa_url": "https://doi.org/10.3390/mol2net-04-06096",
-      "citations": 0,
-      "type": "conference-abstract"
     },
     {
       "id": "https://openalex.org/W2593710600",
@@ -1332,7 +1289,7 @@
       "doi": "https://doi.org/10.3389/fpls.2016.00912",
       "url": "https://doi.org/10.3389/fpls.2016.00912",
       "oa_url": "https://www.frontiersin.org/articles/10.3389/fpls.2016.00912/pdf",
-      "citations": 38,
+      "citations": 37,
       "type": "article"
     },
     {
@@ -1359,26 +1316,6 @@
       "oa_url": "https://www.nature.com/articles/srep19492.pdf",
       "citations": 24,
       "type": "article"
-    },
-    {
-      "id": "https://openalex.org/W2547989349",
-      "title": "Comparative study of molecular binding sites of nitrate and auxin in Arabidopsis thaliana NRT1.1 & NRT1.2 transporter.",
-      "authors": [
-        "Wendy Gonzalez",
-        "Daniel Bustos",
-        "Gabriel Krouk",
-        "Rodrigo Gutiérrez"
-      ],
-      "venue": "MOL2NET International Conference on Multidisciplinary Sciences (MOL2NET)",
-      "year": 2016,
-      "volume": null,
-      "issue": null,
-      "pages": "17011-17011",
-      "doi": "https://doi.org/10.3390/mol2net-02-17011",
-      "url": "https://doi.org/10.3390/mol2net-02-17011",
-      "oa_url": "https://doi.org/10.3390/mol2net-02-17011",
-      "citations": 0,
-      "type": "conference-abstract"
     }
   ]
 }
