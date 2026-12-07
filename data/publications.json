@@ -1,14 +1,14 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "source": "OpenAlex",
   "filters": [
     "author.orcid:0000-0002-2136-2305",
     "author.id:A5137396268"
   ],
-  "count": 53,
-  "citations": 496,
-  "h_index": 13,
-  "i10_index": 19,
+  "count": 55,
+  "citations": 471,
+  "h_index": 12,
+  "i10_index": 18,
   "works": [
     {
       "id": "https://openalex.org/W7139116793",
@@ -32,7 +32,7 @@
       "doi": "https://doi.org/10.1007/s11103-026-01691-0",
       "url": "https://doi.org/10.1007/s11103-026-01691-0",
       "oa_url": null,
-      "citations": 1,
+      "citations": 2,
       "type": "article"
     },
     {
@@ -56,7 +56,7 @@
       "year": 2026,
       "volume": "27",
       "issue": "8",
-      "pages": "3561-3561",
+      "pages": "3561",
       "doi": "https://doi.org/10.3390/ijms27083561",
       "url": "https://doi.org/10.3390/ijms27083561",
       "oa_url": "https://www.mdpi.com/1422-0067/27/8/3561/pdf?version=1776344050",
@@ -85,7 +85,7 @@
       "year": 2026,
       "volume": "27",
       "issue": "16",
-      "pages": "7306-7306",
+      "pages": "7306",
       "doi": "https://doi.org/10.3390/ijms27167306",
       "url": "https://doi.org/10.3390/ijms27167306",
       "oa_url": "https://doi.org/10.3390/ijms27167306",
@@ -110,7 +110,7 @@
       "year": 2026,
       "volume": "27",
       "issue": "20",
-      "pages": "9159-9159",
+      "pages": "9159",
       "doi": "https://doi.org/10.3390/ijms27209159",
       "url": "https://doi.org/10.3390/ijms27209159",
       "oa_url": "https://doi.org/10.3390/ijms27209159",
@@ -181,7 +181,7 @@
       "pages": null,
       "doi": "https://doi.org/10.1002/prot.70167",
       "url": "https://doi.org/10.1002/prot.70167",
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/prot.70167",
+      "oa_url": null,
       "citations": 0,
       "type": "article"
     },
@@ -235,7 +235,7 @@
       "pages": "C2070-C2084",
       "doi": "https://doi.org/10.1152/ajpcell.00346.2024",
       "url": "https://doi.org/10.1152/ajpcell.00346.2024",
-      "oa_url": "https://doi.org/10.1152/ajpcell.00346.2024",
+      "oa_url": "https://journals.physiology.org/doi/pdf/10.1152/ajpcell.00346.2024",
       "citations": 4,
       "type": "article"
     },
@@ -339,7 +339,7 @@
       "year": 2025,
       "volume": "26",
       "issue": "10",
-      "pages": "4706-4706",
+      "pages": "4706",
       "doi": "https://doi.org/10.3390/ijms26104706",
       "url": "https://doi.org/10.3390/ijms26104706",
       "oa_url": "https://www.mdpi.com/1422-0067/26/10/4706/pdf?version=1747231028",
@@ -369,7 +369,7 @@
       "doi": "https://doi.org/10.1016/j.plaphy.2025.110847",
       "url": "https://doi.org/10.1016/j.plaphy.2025.110847",
       "oa_url": "https://doi.org/10.1016/j.plaphy.2025.110847",
-      "citations": 1,
+      "citations": 2,
       "type": "article"
     },
     {
@@ -462,36 +462,11 @@
       "year": 2024,
       "volume": "25",
       "issue": "4",
-      "pages": "1968-1968",
+      "pages": "1968",
       "doi": "https://doi.org/10.3390/ijms25041968",
       "url": "https://doi.org/10.3390/ijms25041968",
       "oa_url": "https://www.mdpi.com/1422-0067/25/4/1968/pdf?version=1707214290",
       "citations": 23,
-      "type": "article"
-    },
-    {
-      "id": "https://openalex.org/W4402758747",
-      "title": "A study of the oral bioavailability and biodistribution increase of Nanoencapsulation-driven Delivering radiolabeled anthocyanins",
-      "authors": [
-        "Thiécla Katiane Osvaldt Rosales",
-        "Fábio Fernando Alves da Silva",
-        "Andy Gonzàlez Rivera",
-        "Sofia Nascimento dos Santos",
-        "Daniel Bustos",
-        "Luis Alberto Morales-Quintana",
-        "Hélder A. Santos",
-        "Emerson Soares Bernardes",
-        "João Paulo Fabi"
-      ],
-      "venue": "Food Research International",
-      "year": 2024,
-      "volume": "197",
-      "issue": "Pt 1",
-      "pages": "115125-115125",
-      "doi": "https://doi.org/10.1016/j.foodres.2024.115125",
-      "url": "https://doi.org/10.1016/j.foodres.2024.115125",
-      "oa_url": "https://research.rug.nl/en/publications/9f4b4bb6-00f1-4621-82be-0c079230a3ca",
-      "citations": 14,
       "type": "article"
     },
     {
@@ -516,7 +491,32 @@
       "doi": "https://doi.org/10.1016/j.plaphy.2024.108417",
       "url": "https://doi.org/10.1016/j.plaphy.2024.108417",
       "oa_url": null,
-      "citations": 13,
+      "citations": 15,
+      "type": "article"
+    },
+    {
+      "id": "https://openalex.org/W4402758747",
+      "title": "A study of the oral bioavailability and biodistribution increase of Nanoencapsulation-driven Delivering radiolabeled anthocyanins",
+      "authors": [
+        "Thiécla Katiane Osvaldt Rosales",
+        "Fábio Fernando Alves da Silva",
+        "Andy Gonzàlez Rivera",
+        "Sofia Nascimento dos Santos",
+        "Daniel Bustos",
+        "Luis Alberto Morales-Quintana",
+        "Hélder A. Santos",
+        "Emerson Soares Bernardes",
+        "João Paulo Fabi"
+      ],
+      "venue": "Food Research International",
+      "year": 2024,
+      "volume": "197",
+      "issue": "Pt 1",
+      "pages": "115125-115125",
+      "doi": "https://doi.org/10.1016/j.foodres.2024.115125",
+      "url": "https://doi.org/10.1016/j.foodres.2024.115125",
+      "oa_url": "https://research.rug.nl/en/publications/9f4b4bb6-00f1-4621-82be-0c079230a3ca",
+      "citations": 15,
       "type": "article"
     },
     {
@@ -542,7 +542,7 @@
       "doi": "https://doi.org/10.1016/j.plaphy.2024.108668",
       "url": "https://doi.org/10.1016/j.plaphy.2024.108668",
       "oa_url": null,
-      "citations": 13,
+      "citations": 14,
       "type": "article"
     },
     {
@@ -584,7 +584,7 @@
       "year": 2024,
       "volume": "10",
       "issue": "3",
-      "pages": "185-185",
+      "pages": "185",
       "doi": "https://doi.org/10.3390/gels10030185",
       "url": "https://doi.org/10.3390/gels10030185",
       "oa_url": "https://www.mdpi.com/2310-2861/10/3/185/pdf?version=1709876789",
@@ -612,7 +612,7 @@
       "year": 2024,
       "volume": "25",
       "issue": "15",
-      "pages": "8027-8027",
+      "pages": "8027",
       "doi": "https://doi.org/10.3390/ijms25158027",
       "url": "https://doi.org/10.3390/ijms25158027",
       "oa_url": "https://www.mdpi.com/1422-0067/25/15/8027/pdf?version=1721733686",
@@ -638,7 +638,7 @@
       "year": 2024,
       "volume": "25",
       "issue": "8",
-      "pages": "4303-4303",
+      "pages": "4303",
       "doi": "https://doi.org/10.3390/ijms25084303",
       "url": "https://doi.org/10.3390/ijms25084303",
       "oa_url": "https://www.mdpi.com/1422-0067/25/8/4303/pdf?version=1712980617",
@@ -734,7 +734,7 @@
       "year": 2023,
       "volume": "15",
       "issue": "15",
-      "pages": "3217-3217",
+      "pages": "3217",
       "doi": "https://doi.org/10.3390/polym15153217",
       "url": "https://doi.org/10.3390/polym15153217",
       "oa_url": "https://www.mdpi.com/2073-4360/15/15/3217/pdf?version=1690539576",
@@ -762,7 +762,7 @@
       "year": 2023,
       "volume": "15",
       "issue": "14",
-      "pages": "3020-3020",
+      "pages": "3020",
       "doi": "https://doi.org/10.3390/polym15143020",
       "url": "https://doi.org/10.3390/polym15143020",
       "oa_url": "https://www.mdpi.com/2073-4360/15/14/3020/pdf?version=1689158500",
@@ -789,7 +789,7 @@
       "year": 2023,
       "volume": "15",
       "issue": "2",
-      "pages": "474-474",
+      "pages": "474",
       "doi": "https://doi.org/10.3390/pharmaceutics15020474",
       "url": "https://doi.org/10.3390/pharmaceutics15020474",
       "oa_url": "https://www.mdpi.com/1999-4923/15/2/474/pdf?version=1676517509",
@@ -831,7 +831,7 @@
       "year": 2023,
       "volume": "24",
       "issue": "5",
-      "pages": "4470-4470",
+      "pages": "4470",
       "doi": "https://doi.org/10.3390/ijms24054470",
       "url": "https://doi.org/10.3390/ijms24054470",
       "oa_url": "https://www.mdpi.com/1422-0067/24/5/4470/pdf?version=1677222054",
@@ -937,7 +937,7 @@
       "year": 2021,
       "volume": "13",
       "issue": "22",
-      "pages": "3993-3993",
+      "pages": "3993",
       "doi": "https://doi.org/10.3390/polym13223993",
       "url": "https://doi.org/10.3390/polym13223993",
       "oa_url": "https://www.mdpi.com/2073-4360/13/22/3993/pdf?version=1637297309",
@@ -988,7 +988,7 @@
       "year": 2021,
       "volume": "21",
       "issue": "23",
-      "pages": "8058-8058",
+      "pages": "8058",
       "doi": "https://doi.org/10.3390/s21238058",
       "url": "https://doi.org/10.3390/s21238058",
       "oa_url": "https://doi.org/10.3390/s21238058",
@@ -1039,30 +1039,6 @@
       "type": "conference-paper"
     },
     {
-      "id": "https://openalex.org/W3031693632",
-      "title": "Evolutionary analyses reveal independent origins of gene repertoires and structural motifs associated to fast inactivation in calcium-selective TRPV channels",
-      "authors": [
-        "Lisandra Flores-Aldama",
-        "Michael W. Vandewege",
-        "Kattina Zavala",
-        "Charlotte K. Colenso",
-        "Daniel Bustos",
-        "Wendy Gonzalez",
-        "Sebastian E. Brauchi",
-        "Juan C. Opazo"
-      ],
-      "venue": "Scientific Reports",
-      "year": 2020,
-      "volume": "10",
-      "issue": "1",
-      "pages": "8684-8684",
-      "doi": "https://doi.org/10.1038/s41598-020-65679-6",
-      "url": "https://doi.org/10.1038/s41598-020-65679-6",
-      "oa_url": "https://www.nature.com/articles/s41598-020-65679-6.pdf",
-      "citations": 31,
-      "type": "article"
-    },
-    {
       "id": "https://openalex.org/W2998940007",
       "title": "Elucidating the Structural Basis of the Intracellular pH Sensing Mechanism of TASK-2 K2P Channels",
       "authors": [
@@ -1081,7 +1057,7 @@
       "year": 2020,
       "volume": "21",
       "issue": "2",
-      "pages": "532-532",
+      "pages": "532",
       "doi": "https://doi.org/10.3390/ijms21020532",
       "url": "https://doi.org/10.3390/ijms21020532",
       "oa_url": "https://www.mdpi.com/1422-0067/21/2/532/pdf?version=1579173467",
@@ -1128,7 +1104,7 @@
       "url": "https://doi.org/10.1016/j.biocel.2019.04.010",
       "oa_url": null,
       "citations": 18,
-      "type": "article"
+      "type": "review"
     },
     {
       "id": "https://openalex.org/W2974635049",
@@ -1144,12 +1120,33 @@
       "year": 2019,
       "volume": "20",
       "issue": "18",
-      "pages": "4651-4651",
+      "pages": "4651",
       "doi": "https://doi.org/10.3390/ijms20184651",
       "url": "https://doi.org/10.3390/ijms20184651",
       "oa_url": "https://www.mdpi.com/1422-0067/20/18/4651/pdf?version=1568883868",
       "citations": 3,
       "type": "erratum"
+    },
+    {
+      "id": "https://openalex.org/W2908544141",
+      "title": "Elucidating the role of the intracellular pH sensing mechanism of TASK-2 K2P channel",
+      "authors": [
+        "Wendy González",
+        "Daniel Bustos",
+        "Francisco Sepúlveda",
+        "Guierdy Concha",
+        "Leandro Zúñiga"
+      ],
+      "venue": "MOL2NET International Conference on Multidisciplinary Sciences (MOL2NET)",
+      "year": 2019,
+      "volume": null,
+      "issue": null,
+      "pages": "6119",
+      "doi": "https://doi.org/10.3390/mol2net-04-06119",
+      "url": "https://doi.org/10.3390/mol2net-04-06119",
+      "oa_url": "https://doi.org/10.3390/mol2net-04-06119",
+      "citations": 0,
+      "type": "conference-abstract"
     },
     {
       "id": "https://openalex.org/W2914426104",
@@ -1187,7 +1184,7 @@
       "year": 2018,
       "volume": "19",
       "issue": "8",
-      "pages": "2437-2437",
+      "pages": "2437",
       "doi": "https://doi.org/10.3390/ijms19082437",
       "url": "https://doi.org/10.3390/ijms19082437",
       "oa_url": "https://www.mdpi.com/1422-0067/19/8/2437/pdf",
@@ -1236,6 +1233,28 @@
       "oa_url": "https://www.cell.com/article/S0006349517338924/pdf",
       "citations": 0,
       "type": "article"
+    },
+    {
+      "id": "https://openalex.org/W2906336334",
+      "title": "EVOLUTIONARY VARIATIONS IN HLH DOMAIN MODULATES THE FAST INACTIVATION PHASE IN CALCIUM SELECTIVE TRP CHANNELS.",
+      "authors": [
+        "Seabastian Brauchi",
+        "Lisandra Flores",
+        "Kattina Zavala",
+        "Juan C Opazo",
+        "Daniel Bustos",
+        "Wendy Gonzalez"
+      ],
+      "venue": "MOL2NET International Conference on Multidisciplinary Sciences (MOL2NET)",
+      "year": 2018,
+      "volume": null,
+      "issue": null,
+      "pages": "6096",
+      "doi": "https://doi.org/10.3390/mol2net-04-06096",
+      "url": "https://doi.org/10.3390/mol2net-04-06096",
+      "oa_url": "https://doi.org/10.3390/mol2net-04-06096",
+      "citations": 0,
+      "type": "conference-abstract"
     },
     {
       "id": "https://openalex.org/W2593710600",
@@ -1316,6 +1335,26 @@
       "oa_url": "https://www.nature.com/articles/srep19492.pdf",
       "citations": 24,
       "type": "article"
+    },
+    {
+      "id": "https://openalex.org/W2547989349",
+      "title": "Comparative study of molecular binding sites of nitrate and auxin in Arabidopsis thaliana NRT1.1 & NRT1.2 transporter.",
+      "authors": [
+        "Wendy Gonzalez",
+        "Daniel Bustos",
+        "Gabriel Krouk",
+        "Rodrigo Gutiérrez"
+      ],
+      "venue": "MOL2NET International Conference on Multidisciplinary Sciences (MOL2NET)",
+      "year": 2016,
+      "volume": null,
+      "issue": null,
+      "pages": "17011-17011",
+      "doi": "https://doi.org/10.3390/mol2net-02-17011",
+      "url": "https://doi.org/10.3390/mol2net-02-17011",
+      "oa_url": "https://doi.org/10.3390/mol2net-02-17011",
+      "citations": 0,
+      "type": "conference-abstract"
     }
   ]
 }
