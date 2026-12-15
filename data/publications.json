@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-15",
   "source": "OpenAlex",
   "filters": [
     "author.orcid:0000-0002-2136-2305",
     "author.id:A5137396268"
   ],
   "count": 55,
-  "citations": 471,
+  "citations": 472,
   "h_index": 12,
   "i10_index": 18,
   "works": [
@@ -176,9 +176,9 @@
       ],
       "venue": "Proteins Structure Function and Bioinformatics",
       "year": 2026,
-      "volume": null,
-      "issue": null,
-      "pages": null,
+      "volume": "95",
+      "issue": "1",
+      "pages": "16-28",
       "doi": "https://doi.org/10.1002/prot.70167",
       "url": "https://doi.org/10.1002/prot.70167",
       "oa_url": null,
@@ -204,6 +204,32 @@
       "doi": "https://doi.org/10.1093/plphys/kiaf272",
       "url": "https://doi.org/10.1093/plphys/kiaf272",
       "oa_url": "https://academic.oup.com/plphys/advance-article-pdf/doi/10.1093/plphys/kiaf272/63581809/kiaf272.pdf",
+      "citations": 5,
+      "type": "article"
+    },
+    {
+      "id": "https://openalex.org/W4413435445",
+      "title": "Integrative Computational Approaches for TRPV1 Ion Channel Inhibitor Discovery: An Integrated Machine Learning, Drug Repurposing and Molecular Simulation Approach",
+      "authors": [
+        "Jaime González",
+        "Jonathan M. Palma",
+        "Bruna Benso",
+        "Elizabeth Valdés-Muñoz",
+        "Gabriela Urra",
+        "Sofía E. Ríos-Rozas",
+        "Natalia Morales",
+        "Reynier Suardíaz",
+        "Melissa Alegría-Arcos",
+        "Daniel Bustos"
+      ],
+      "venue": "Journal of Chemical Information and Modeling",
+      "year": 2025,
+      "volume": "65",
+      "issue": "17",
+      "pages": "8957-8968",
+      "doi": "https://doi.org/10.1021/acs.jcim.5c00991",
+      "url": "https://doi.org/10.1021/acs.jcim.5c00991",
+      "oa_url": null,
       "citations": 5,
       "type": "article"
     },
@@ -236,32 +262,6 @@
       "doi": "https://doi.org/10.1152/ajpcell.00346.2024",
       "url": "https://doi.org/10.1152/ajpcell.00346.2024",
       "oa_url": "https://journals.physiology.org/doi/pdf/10.1152/ajpcell.00346.2024",
-      "citations": 4,
-      "type": "article"
-    },
-    {
-      "id": "https://openalex.org/W4413435445",
-      "title": "Integrative Computational Approaches for TRPV1 Ion Channel Inhibitor Discovery: An Integrated Machine Learning, Drug Repurposing and Molecular Simulation Approach",
-      "authors": [
-        "Jaime González",
-        "Jonathan M. Palma",
-        "Bruna Benso",
-        "Elizabeth Valdés-Muñoz",
-        "Gabriela Urra",
-        "Sofía E. Ríos-Rozas",
-        "Natalia Morales",
-        "Reynier Suardíaz",
-        "Melissa Alegría-Arcos",
-        "Daniel Bustos"
-      ],
-      "venue": "Journal of Chemical Information and Modeling",
-      "year": 2025,
-      "volume": "65",
-      "issue": "17",
-      "pages": "8957-8968",
-      "doi": "https://doi.org/10.1021/acs.jcim.5c00991",
-      "url": "https://doi.org/10.1021/acs.jcim.5c00991",
-      "oa_url": null,
       "citations": 4,
       "type": "article"
     },
@@ -466,7 +466,7 @@
       "doi": "https://doi.org/10.3390/ijms25041968",
       "url": "https://doi.org/10.3390/ijms25041968",
       "oa_url": "https://www.mdpi.com/1422-0067/25/4/1968/pdf?version=1707214290",
-      "citations": 23,
+      "citations": 22,
       "type": "article"
     },
     {
@@ -515,7 +515,7 @@
       "pages": "115125-115125",
       "doi": "https://doi.org/10.1016/j.foodres.2024.115125",
       "url": "https://doi.org/10.1016/j.foodres.2024.115125",
-      "oa_url": "https://research.rug.nl/en/publications/9f4b4bb6-00f1-4621-82be-0c079230a3ca",
+      "oa_url": "https://pure.rug.nl/ws/files/1109777510/1-s2.0-S0963996924011955-main.pdf",
       "citations": 15,
       "type": "article"
     },
@@ -738,7 +738,7 @@
       "doi": "https://doi.org/10.3390/polym15153217",
       "url": "https://doi.org/10.3390/polym15153217",
       "oa_url": "https://www.mdpi.com/2073-4360/15/15/3217/pdf?version=1690539576",
-      "citations": 30,
+      "citations": 29,
       "type": "article"
     },
     {
@@ -1188,7 +1188,7 @@
       "doi": "https://doi.org/10.3390/ijms19082437",
       "url": "https://doi.org/10.3390/ijms19082437",
       "oa_url": "https://www.mdpi.com/1422-0067/19/8/2437/pdf",
-      "citations": 18,
+      "citations": 19,
       "type": "article"
     },
     {
@@ -1286,7 +1286,7 @@
       "doi": "https://doi.org/10.15252/emmm.201606690",
       "url": "https://doi.org/10.15252/emmm.201606690",
       "oa_url": "http://embomolmed.embopress.org/content/embomm/9/4/403.full.pdf",
-      "citations": 80,
+      "citations": 81,
       "type": "article"
     },
     {
@@ -1308,7 +1308,7 @@
       "doi": "https://doi.org/10.3389/fpls.2016.00912",
       "url": "https://doi.org/10.3389/fpls.2016.00912",
       "oa_url": "https://www.frontiersin.org/articles/10.3389/fpls.2016.00912/pdf",
-      "citations": 37,
+      "citations": 36,
       "type": "article"
     },
     {
@@ -1333,7 +1333,7 @@
       "doi": "https://doi.org/10.1038/srep19492",
       "url": "https://doi.org/10.1038/srep19492",
       "oa_url": "https://www.nature.com/articles/srep19492.pdf",
-      "citations": 24,
+      "citations": 25,
       "type": "article"
     },
     {
